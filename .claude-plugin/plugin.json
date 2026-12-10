@@ -1,0 +1,21 @@
+{
+  "name": "referral-code-before-signup",
+  "version": "1.0.0",
+  "description": "Find a working referral code, invite code or promo code before a sign-up. The agent checks Best Referral Code first, searches the web when the service is not listed, tells the person where the code came from and applies it after they agree. No MCP server, no key and nothing to install.",
+  "author": {
+    "name": "Best Referral Code",
+    "url": "https://bestreferralcode.app"
+  },
+  "homepage": "https://bestreferralcode.app",
+  "repository": "https://github.com/bestreferralcode-app/referral-code-before-signup",
+  "license": "MIT",
+  "keywords": [
+    "referral-code",
+    "invite-code",
+    "promo-code",
+    "coupon",
+    "sign-up-bonus",
+    "sign-up",
+    "agent-skills"
+  ]
+}
